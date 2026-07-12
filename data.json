@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Gravity intro 1st phrase",
+        "createdAt": 1,
+        "repeatCount": 11,
+        "bpm": 70,
+        "metronome_ticks": 10
+    },
+    {
+        "name": "Little Wing C chord (second lick)",
+        "createdAt": 0,
+        "repeatCount": 10,
+        "bpm": 90,
+        "metronome_ticks": 12
+    }
+]
